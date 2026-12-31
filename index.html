@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>To My 3inaya, New Year 2027</title>
+<meta name="claude:search" content="A cinematic, romantic New Year 2027 website: an interactive love letter with a blooming rose, a storybook, a handwritten poem, an apology, a flower garden, 365 reasons and a film-like ending. Dark night sky, red roses, gold and ivory, with piano music.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="A little universe, made only for you.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0a0407">
+<meta property="og:title" content="To My 3inaya ❤️">
+<meta property="og:description" content="A little universe, made only for you.">
+<link rel="icon" type="image/png" href="assets/images/icon.png">
+<link rel="apple-touch-icon" href="assets/images/icon.png">
+<link rel="preload" href="assets/fonts/bodoni-italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body class="intro-open">
+
+<!-- The night sky behind everything, and the layer for bursts of petals in front -->
+<canvas id="sky" aria-hidden="true"></canvas>
+<canvas id="fx" aria-hidden="true"></canvas>
+
+<!-- ============ THE OPENING ============ -->
+<div id="intro" role="dialog" aria-label="Opening">
+  <div class="intro-lines" id="introLines">
+    <p>Somewhere between a thousand moments,</p>
+    <p>a million emotions,</p>
+    <p>and countless stars...</p>
+    <p class="last">I found my forever in you.</p>
+  </div>
+  <div class="intro-stage" id="introStage">
+    <div class="intro-rose">
+      <canvas id="introRose" width="960" height="960" role="img" aria-label="A red rose opening"></canvas>
+    </div>
+    <h1 id="introTitle">Happy New Year 2027, <span>My Love.</span></h1>
+    <div class="intro-to" id="introTo">
+      <p>To my 3inaya...<br>This little universe is only for you.</p>
+      <button class="btn" id="enter">Enter our little universe ❤️</button>
+      <label class="with-music"><input type="checkbox" id="withMusic" checked> <span>With music</span></label>
+    </div>
+  </div>
+  <button class="quiet" id="skipIntro">Skip the opening</button>
+</div>
+<div id="veil" aria-hidden="true"></div>
+
+<!-- ============ MENU AND MUSIC ============ -->
+<button id="menuBtn" class="chrome" aria-haspopup="dialog">Chapters</button>
+<dialog id="menu" aria-label="Chapters">
+  <button id="menuClose" class="chrome">Close</button>
+  <nav>
+    <a href="#names">For you</a>
+    <a href="#story">Our story</a>
+    <a href="#letter">The love letter</a>
+    <a href="#promise">My promise</a>
+    <a href="#garden">Your garden</a>
+    <a href="#reasons">365 reasons</a>
+    <a href="#year">Our 2027</a>
+    <a href="#finale">The final scene</a>
+  </nav>
+</dialog>
+
+<!-- MUSIC: to use another song, replace assets/music/our-song.mp3 (see README.md) -->
+<div id="player" class="chrome">
+  <button id="play" aria-label="Play music" aria-pressed="false">
+    <svg viewBox="0 0 48 48" aria-hidden="true">
+      <circle class="track" cx="24" cy="24" r="21"/><circle class="progress" id="ring" cx="24" cy="24" r="21" pathLength="100"/>
+      <path class="i-play" d="M19.5 15.5v17l14-8.500z"/><path class="i-pause" d="M18 16h4v16h-4zM26 16h4v16h-4z"/>
+    </svg>
+  </button>
+  <span id="song">For my Nouara</span>
+  <input id="volume" type="range" min="0" max="1" step="0.05" value="0.7" aria-label="Volume">
+  <audio id="audio" src="assets/music/our-song.mp3" loop preload="none"></audio>
+</div>
+
+<main id="main">
+
+<!-- ============ HER NAMES ============ -->
+<section id="names" class="scene">
+  <img class="names-rose" src="assets/images/rose.webp" alt="" width="1200" height="1200">
+  <img class="names-moon" src="assets/images/moon.webp" alt="" width="640" height="640">
+  <p class="names-text" id="namesText">
+    <span class="nl">To the woman who is <b>my 3inaya,</b></span>
+    <span class="nl">the light of my eyes, <b>my 3enni,</b></span>
+    <span class="nl">my beautiful <b>Nouara,</b></span>
+    <span class="nl">my wife, <b>my Marti,</b></span>
+    <span class="nl">and the love of my life, <b>Hob Hyetti.</b></span>
+  </p>
+</section>
+
+<!-- ============ OUR STORY ============ -->
+<section id="story" class="scene">
+  <h2 class="rise">Our Story, My Favorite Story.</h2>
+  <div class="book-wrap">
+    <div class="book" id="book" tabindex="0" role="group" aria-label="A storybook. Use the arrow keys or the buttons to turn the pages.">
+      <article class="leaf"><div class="face front"><p>Life is not always a perfect movie.</p><p>Sometimes there are difficult scenes,<br>unexpected storms,<br>misunderstandings and tears.</p></div><div class="face back" style="--x:18%;--y:62%"></div></article>
+      <article class="leaf"><div class="face front"><p>But if I could choose again,<br>if I could travel through a thousand different lives,<br>I would still search for you.</p></div><div class="face back" style="--x:85%;--y:20%"></div></article>
+      <article class="leaf"><div class="face front"><p>Not because everything was always perfect,<br>but because you are the person with whom<br>I want to make everything better.</p></div><div class="face back" style="--x:40%;--y:90%"></div></article>
+      <article class="leaf"><div class="face front"><p>Love, I have learned, is not only the music at the end of the film.</p><p>It is the quiet middle: two people in the same ordinary evening, passing each other the small things of life, and still looking up.</p></div><div class="face back" style="--x:90%;--y:75%"></div></article>
+      <article class="leaf"><div class="face front"><p>I would not tear out a single page of us, not even the creased ones.</p><p>Forgiveness cannot be hurried. It is a door that opens from the inside, and I would rather wait beside it, gently, than ask you to pretend.</p></div><div class="face back" style="--x:15%;--y:15%"></div></article>
+      <article class="leaf"><div class="face front"><p>And choosing you is not something I did once.</p><p>I do it in the morning, before I have found my words, and again at night, when the day has used them all.</p></div><div class="face back" style="--x:60%;--y:40%"></div></article>
+    </div>
+    <div class="book-nav">
+      <button class="quiet" id="prevPage" disabled>Back</button>
+      <button class="btn small" id="nextPage">Turn the page</button>
+    </div>
+  </div>
+
+  <ol class="vine" id="vine">
+    <svg class="stem" viewBox="0 0 40 1000" preserveAspectRatio="none" aria-hidden="true"><path id="stemPath" pathLength="1" d="M20 0C44 90 -4 160 20 250S44 410 20 500S-4 660 20 750S40 900 20 1000"/></svg>
+    <li><canvas width="360" height="360" aria-hidden="true"></canvas><div><h3>Every moment that brought us closer.</h3><p>The large ones, and the ones so small that only my heart kept a record of them.</p></div></li>
+    <li><canvas width="360" height="360" aria-hidden="true"></canvas><div><h3>Every smile that made my day.</h3><p>You gave them away so easily. I kept each one like a pressed flower.</p></div></li>
+    <li><canvas width="360" height="360" aria-hidden="true"></canvas><div><h3>Every challenge that taught us something.</h3><p>Roots grow deepest in the seasons when nobody can see the flower.</p></div></li>
+    <li><canvas width="360" height="360" aria-hidden="true"></canvas><div><h3>Every reason I still choose you.</h3><p>There are more of them today than there were yesterday. I have counted.</p></div></li>
+  </ol>
+</section>
+
+<!-- ============ THE LOVE LETTER ============ -->
+<section id="letter" class="scene">
+  <div class="paper" id="paper">
+    <img class="paper-rose" src="assets/images/rose.webp" alt="" width="1200" height="1200" loading="lazy">
+    <h2>To My Forever Love...</h2>
+    <div class="hand" id="hand">
+      <p>I went looking for a word for you tonight,<br>and the whole dictionary went quiet.<br>So I borrowed the moon instead,<br>the way she keeps returning,<br>even on the nights she is only<br>a thread of light.</p>
+      <p>You are that to me.<br>You are the small gold window<br>seen from far out on a dark ocean<br>that tells a tired sailor<br>he has a home.</p>
+      <p>Before you, I knew the names of flowers.<br>With you, I learned why they open.<br>You walk into an ordinary room<br>and the room remembers it has windows.</p>
+      <p>I won't pretend our sky was always clear.<br>Some nights the stars were hard to find.<br>But a star behind a cloud is still a star,<br>and you, behind any storm,<br>are still my wife, still my wonder.</p>
+      <p>So let me be the wall around our garden<br>and never the wind that shakes it.<br>Let me be patient, the way roots are,<br>and come back every morning like the tide,<br>with both hands open.</p>
+      <p>Let me grow beside you<br>slowly, the way old trees do,<br>leaning a little closer every year.<br>And if I may leave one thing in your days,<br>let it be the sound of your own laughter.</p>
+      <p class="heart-of-it">My 3inaya,<br>you are not just someone I love.<br>You are someone I want to build with,<br>dream with,<br>grow with,<br>fight for,<br>and grow old beside.</p>
+      <p class="heart-of-it">You are my Nouara,<br>the flower I want to protect,<br>the light I want to come home to,<br>and the heart I never want to stop choosing.</p>
+      <p>And if anyone asks me what forever is,<br>I won't speak of time.<br>I will say your name.</p>
+    </div>
+    <button class="quiet ink" id="showLetter">Show the whole letter</button>
+  </div>
+</section>
+
+<!-- ============ THE APOLOGY ============ -->
+<section id="promise" class="scene">
+  <div class="candle" aria-hidden="true"></div>
+  <div class="vow">
+    <p class="salute rise">My love,</p>
+    <p class="lead rise">I am sorry for everything that hurt between us this year.</p>
+    <p class="rise">For every moment I made you sad,<br>for every time I did not understand you,<br>for every word I should have said differently,<br>and for anything I did that made your heart feel heavy.</p>
+    <p class="rise">I don't want to carry the same mistakes into our new year.</p>
+    <p class="rise">I promise you that our life, our happiness and our relationship will be my first priority.</p>
+    <p class="rise">I want to listen to you more,<br>understand you better,<br>respect your feelings,<br>and show you, through my actions, how important you are to me.</p>
+    <p class="rise">I know I cannot promise you a perfect life, but I promise to keep trying to be a better husband to you, every single day.</p>
+    <p class="rise">Despite everything, I will keep choosing you.<br>I am with you until my last drop of blood.</p>
+    <p class="french rise" lang="fr">Malgré tout, je ferai de mon mieux pour être parfait avec toi, mon ange parfait.</p>
+    <p class="rise">Not because I believe I am perfect, but because you deserve a husband who never stops trying to become better.</p>
+    <p class="three rise"><span>You are my wife.</span> <span>You are my love.</span> <span>You are my home.</span></p>
+    <p class="rise">And I want our next chapters to be more beautiful than everything that came before.</p>
+  </div>
+  <blockquote class="rise">2027 is not just another year. It's another promise to love you better.</blockquote>
+</section>
+
+<!-- ============ THE GARDEN ============ -->
+<section id="garden" class="scene full">
+  <canvas id="gardenCanvas" role="img" aria-label="A moonlit garden. Touch it anywhere to plant a flower."></canvas>
+  <p class="garden-quote rise">If I could give you one flower for every time I think about you, you would have a garden that reaches beyond the stars.</p>
+  <p id="whisper" aria-live="polite"></p>
+  <div class="garden-act">
+    <button class="btn" id="bloom">Make our garden bloom 🌹</button>
+    <p>Or touch the ground, and plant one yourself.</p>
+  </div>
+</section>
+
+<!-- ============ 365 REASONS ============ -->
+<section id="reasons" class="scene">
+  <h2 class="rise">365 Days, 365 Reasons to Love You.</h2>
+  <canvas id="heart365" width="800" height="740" role="img" aria-label="A heart made of 365 small lights. Each reason lights one more."></canvas>
+  <div class="reason-side">
+    <p id="reason" aria-live="polite">Every light in this heart is a day of our year, and every day has its reason.</p>
+    <button class="btn" id="giveReason">Give me a reason ❤️</button>
+    <p id="count">365 lights are waiting for you.</p>
+  </div>
+</section>
+
+<!-- ============ OUR 2027 ============ -->
+<section id="year" class="scene">
+  <h2 class="rise">Our 2027: A New Chapter.</h2>
+  <div class="turn" id="turn" role="img" aria-label="2026 becomes 2027">
+    <svg viewBox="0 0 400 400" aria-hidden="true"><circle class="t0" cx="200" cy="200" r="190"/><circle class="t1" cx="200" cy="200" r="190" pathLength="100"/></svg>
+    <div class="digits" aria-hidden="true">202<span class="reel"><i>6</i><i>7</i></span></div>
+  </div>
+  <div class="more">
+    <p class="more-word" aria-hidden="true">More</p>
+    <ul id="moreList" aria-label="More">
+      <li>communication</li><li>patience</li><li>understanding</li><li>laughter</li><li>beautiful memories</li><li>adventures together</li><li>respect</li><li>affection</li><li>appreciation</li><li>moments where we choose each other</li>
+    </ul>
+  </div>
+  <p class="year-quote rise">I don't need a perfect year.<br>I just want a year where we grow together,<br>hold each other's hands,<br>and never forget why we chose each other.</p>
+</section>
+
+<!-- ============ THE FINAL SCENE ============ -->
+<section id="finale" class="scene full">
+  <canvas id="finalStars" aria-hidden="true"></canvas>
+  <div class="final-rose"><canvas id="finalRose" width="960" height="960" aria-hidden="true"></canvas></div>
+  <div class="final-words" id="finalWords">
+    <p class="cue">To my 3inaya...</p>
+    <p class="cue">To my 3enni...</p>
+    <p class="cue">To my Nouara...</p>
+    <p class="cue">To my Marti...</p>
+    <p class="cue">To my Hob Hyetti...</p>
+    <p class="cue long">Whatever life brings,<br>whatever storms we face,<br>whatever tomorrow looks like...</p>
+    <p class="cue long">I want to face it with you.</p>
+  </div>
+  <div class="ending" id="ending">
+    <p class="titles"><span>MY FIRST CHOICE.</span> <span>MY FAVORITE PERSON.</span> <span>MY FOREVER LOVE.</span></p>
+    <p class="wish">Happy New Year 2027, My Perfect Angel. ❤️</p>
+    <p class="breath">Until my last breath, I choose you.</p>
+    <button class="btn" id="kiss">One more kiss? 💋</button>
+    <a class="quiet" id="secretLink" href="#secret" hidden>There is one more thing, only for you</a>
+  </div>
+</section>
+
+<!-- ============ THE SECRET ============ -->
+<section id="secret" class="scene" hidden>
+  <h2>Only for my 3inaya</h2>
+  <div class="env-wrap" id="envWrap">
+    <button class="envelope" id="envelope" aria-expanded="false" aria-controls="secretNote">
+      <span class="env-back"></span>
+      <span class="env-front"></span>
+      <span class="env-flap"></span>
+      <span class="seal"><img src="assets/images/rose-small.webp" alt="" width="240" height="240"></span>
+      <span class="env-text">There is something I haven't told you enough...</span>
+    </button>
+    <p class="env-hint">Touch the seal to open it</p>
+    <div class="note" id="secretNote" hidden>
+      <p>I know I don't always find the perfect words, and I know I still have so much to learn.</p>
+      <p>But if there is one thing I never want you to doubt, it is this: I am grateful that you are my wife.</p>
+      <p>I want to keep discovering life with you, loving you, and making you feel cherished.</p>
+      <p>You are my Nouara, today, tomorrow, and in every year that follows.</p>
+    </div>
+  </div>
+  <button class="quiet" id="again">Begin again, from the first star</button>
+</section>
+</main>
+
+<script src="reasons.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
